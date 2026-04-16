@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "routes": [
+    {
+      "src": "/api/paytech",
+      "dest": "/api/paytech.js"
+    }
+  ]
+}
